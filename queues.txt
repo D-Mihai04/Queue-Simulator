@@ -1,0 +1,46 @@
+Client with id: 1 has arrival time: 1 and service time: 2
+Client with id: 2 has arrival time: 1 and service time: 2
+Client with id: 3 has arrival time: 1 and service time: 2
+Client with id: 4 has arrival time: 1 and service time: 2
+
+Current time: 0
+Queue 1:
+Empty
+
+
+Current time: 1
+Queue 1:
+Client id: 1 - Arrival Time: 1 Service Time: 2
+Client id: 2 - Arrival Time: 1 Service Time: 2
+Client id: 3 - Arrival Time: 1 Service Time: 2
+Client id: 4 - Arrival Time: 1 Service Time: 2
+
+
+Current time: 2
+Queue 1:
+Client id: 1 - Arrival Time: 1 Service Time: 1
+Client id: 2 - Arrival Time: 1 Service Time: 2
+Client id: 3 - Arrival Time: 1 Service Time: 2
+Client id: 4 - Arrival Time: 1 Service Time: 2
+
+
+Current time: 3
+Queue 1:
+Client id: 2 - Arrival Time: 1 Service Time: 2
+Client id: 3 - Arrival Time: 1 Service Time: 2
+Client id: 4 - Arrival Time: 1 Service Time: 2
+
+
+Current time: 4
+Queue 1:
+Client id: 2 - Arrival Time: 1 Service Time: 1
+Client id: 3 - Arrival Time: 1 Service Time: 2
+Client id: 4 - Arrival Time: 1 Service Time: 2
+
+
+Current time: 5
+Queue 1:
+Client id: 3 - Arrival Time: 1 Service Time: 2
+Client id: 4 - Arrival Time: 1 Service Time: 2
+
+
