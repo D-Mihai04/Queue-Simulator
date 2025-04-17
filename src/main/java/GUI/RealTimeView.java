@@ -7,7 +7,7 @@ public class RealTimeView extends JFrame {
     private final JTextArea textArea;
 
     public RealTimeView() {
-        setTitle("Real-Time View");
+        setTitle("Real Time View");
         setSize(400, 300);
         setDefaultCloseOperation(JFrame.DISPOSE_ON_CLOSE);
         setLocationRelativeTo(null);

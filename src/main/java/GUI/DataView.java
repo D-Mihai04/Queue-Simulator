@@ -46,7 +46,7 @@ public class DataView extends JFrame {
         addField(mainPanel, minServiceTime, minServiceTimeText);
         addField(mainPanel, maxServiceTime, maxServiceTimeText);
         addField(mainPanel, totalSimTimeText, totalSimTime);
-        // mainPanel.add(seeRealTime);
+        mainPanel.add(seeRealTime);
         // mainPanel.add(chooseStrategy);
 
         mainPanel.add(chosenStrategy);

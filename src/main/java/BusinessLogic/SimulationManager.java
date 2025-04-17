@@ -2,6 +2,7 @@ package BusinessLogic;
 import GUI.DataView;
 import GUI.RealTimeView;
 import Model.Client;
+import Model.Queue;
 
 
 import java.io.BufferedWriter;
@@ -26,11 +27,11 @@ public class SimulationManager implements Runnable {
 
 
 
+
     public SimulationManager(DataView view, RealTimeView realTimeView) {
         this.view = view;
         this.realTimeView  = realTimeView;
         this.view.generateClients(new GenerateClients());
-        // this.view.setSeeRealTime(new seeInRealTime());
     }
 
     public void generateNRandomClients() {
@@ -61,7 +62,7 @@ public class SimulationManager implements Runnable {
 
     public synchronized void writeClientsToFile() {
         try {
-            writer = new BufferedWriter(new FileWriter("queues.txt"));
+            writer = new BufferedWriter(new FileWriter("test3.txt"));
             for (Client client : clients) {
                 writer.write("Client with id: " + client.getId() + " has arrival time: " + client.getArrivalTime()
                         + " and service time: " + client.getServiceTime());
@@ -75,27 +76,40 @@ public class SimulationManager implements Runnable {
 
 
 
+
+
     public synchronized void simLog(int currentTime) {
         try {
             writer.write("Current time: " + currentTime + "\n");
-            String queuesInfo = scheduler.printQueues();
-            writer.write(queuesInfo);
+            realTimeView.updateText("Current time: " + currentTime);
+
+            writer.write("Waiting clients:\n");
+            realTimeView.updateText("Waiting clients:");
+            for (Client client : clients) {
+                if (client.getArrivalTime() > currentTime) {
+                    String clientInfo = "(" + client.getId() + " , " + client.getArrivalTime() + " , "
+                            + client.getServiceTime()+ ")";
+                    writer.write(clientInfo + "; ");
+                    realTimeView.updateText(clientInfo);
+                }
+            }
             writer.newLine();
 
-            // System.out.println("Current time: " + currentTime);
-//            for (Client client : clients) {
-//               realTimeView.updateText("Client with id: " + client.getId() + " has arrival time: " + client.getArrivalTime()
-//                        + " and service time: " + client.getServiceTime());
-//
-//            }
-
-            realTimeView.updateText("Current time: " + currentTime);
+            String queuesInfo = scheduler.printQueues();
+            writer.write(queuesInfo + "\n");
             realTimeView.updateText(queuesInfo);
 
             System.out.println("Current time: " + currentTime);
+            System.out.println("Waiting clients:");
+            for (Client client : clients) {
+                if (client.getArrivalTime() > currentTime) {
+                    System.out.println("(" + client.getId() + " , " + client.getArrivalTime()
+                            + ")" + client.getServiceTime());
+                }
+            }
             System.out.println(queuesInfo);
 
-
+            writer.newLine();
         } catch (IOException e) {
             e.printStackTrace();
         }
@@ -103,25 +117,27 @@ public class SimulationManager implements Runnable {
 
 
 
+    private void stopAllQueues() {
+        for (Queue queue : scheduler.getQueues()) {
+            queue.stopQueue();
+        }
+    }
 
     @Override
     public void run() {
-
         for (Client client : clients) {
             realTimeView.updateText("Client id: " + client.getId() + " - Arrival Time: "
                     + client.getArrivalTime() + " Service Time: " + client.getServiceTime());
         }
-
         while (currentTime < timeLimit) {
-
             for (Client client : clients) {
                 if (client.getArrivalTime() == currentTime) {
                     scheduler.dispatchClient(client);
                 }
             }
 
-
             simLog(currentTime);
+
             try {
                 Thread.sleep(1000);
             } catch (InterruptedException e) {
@@ -131,6 +147,8 @@ public class SimulationManager implements Runnable {
 
             currentTime++;
         }
+
+        stopAllQueues();
 
         try {
             if (writer != null) {

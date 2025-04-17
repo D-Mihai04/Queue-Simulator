@@ -11,7 +11,5 @@ public class Main {
         DataView view = new DataView();
         RealTimeView view2 = new RealTimeView();
         SimulationManager simulationManager = new SimulationManager(view,view2);
-        Thread simulationThread = new Thread(simulationManager);
-        simulationThread.start();
     }
 }

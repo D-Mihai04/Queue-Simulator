@@ -47,9 +47,9 @@ public class Scheduler {
                 sb.append("Empty\n");
             } else {
                 for (Client client : queue.getClients()) {
-                    sb.append("Client id: ").append(client.getId())
-                            .append(" - Arrival Time: ").append(client.getArrivalTime())
-                            .append(" Service Time: ").append(client.getServiceTime()).append("\n");
+                    sb.append("(").append(client.getId())
+                            .append(" , ").append(client.getArrivalTime())
+                            .append(" , ").append(client.getServiceTime()).append(")").append("\n");
                 }
             }
             sb.append("\n");
@@ -57,15 +57,15 @@ public class Scheduler {
         }
         return sb.toString();
     }
-    public synchronized void averageWaitingTime(){
-        int total = 0;
-        int average = 0;
-        for (Queue queue : queues) {
-            total += queue.Statistics();
-        }
-        average = total / queues.size();
-        System.out.println(average);
-    }
+//    public synchronized void averageWaitingTime(){
+//        int total = 0;
+//        int average = 0;
+//        for (Queue queue : queues) {
+//            total += queue.Statistics();
+//        }
+//        average = total / queues.size();
+//        System.out.println(average);
+//    }
 
 
     public synchronized ArrayList<Queue> getQueues() {

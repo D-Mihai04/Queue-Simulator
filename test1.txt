@@ -1,0 +1,665 @@
+Client with id: 1 has arrival time: 4 and service time: 3
+Client with id: 3 has arrival time: 12 and service time: 4
+Client with id: 2 has arrival time: 15 and service time: 4
+Client with id: 4 has arrival time: 30 and service time: 3
+
+Current time: 0
+Waiting clients:
+(1 , 4 , 3); (3 , 12 , 4); (2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 1
+Waiting clients:
+(1 , 4 , 3); (3 , 12 , 4); (2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 2
+Waiting clients:
+(1 , 4 , 3); (3 , 12 , 4); (2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 3
+Waiting clients:
+(1 , 4 , 3); (3 , 12 , 4); (2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 4
+Waiting clients:
+(3 , 12 , 4); (2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+(1 , 4 , 3)
+
+Queue 2:
+Empty
+
+
+
+Current time: 5
+Waiting clients:
+(3 , 12 , 4); (2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+(1 , 4 , 2)
+
+Queue 2:
+Empty
+
+
+
+Current time: 6
+Waiting clients:
+(3 , 12 , 4); (2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+(1 , 4 , 1)
+
+Queue 2:
+Empty
+
+
+
+Current time: 7
+Waiting clients:
+(3 , 12 , 4); (2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 8
+Waiting clients:
+(3 , 12 , 4); (2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 9
+Waiting clients:
+(3 , 12 , 4); (2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 10
+Waiting clients:
+(3 , 12 , 4); (2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 11
+Waiting clients:
+(3 , 12 , 4); (2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 12
+Waiting clients:
+(2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+(3 , 12 , 4)
+
+
+
+Current time: 13
+Waiting clients:
+(2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+(3 , 12 , 3)
+
+
+
+Current time: 14
+Waiting clients:
+(2 , 15 , 4); (4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+(3 , 12 , 2)
+
+
+
+Current time: 15
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+(2 , 15 , 4)
+
+Queue 2:
+(3 , 12 , 1)
+
+
+
+Current time: 16
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+(2 , 15 , 3)
+
+Queue 2:
+Empty
+
+
+
+Current time: 17
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+(2 , 15 , 2)
+
+Queue 2:
+Empty
+
+
+
+Current time: 18
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+(2 , 15 , 1)
+
+Queue 2:
+Empty
+
+
+
+Current time: 19
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 20
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 21
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 22
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 23
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 24
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 25
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 26
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 27
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 28
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 29
+Waiting clients:
+(4 , 30 , 3); 
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 30
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+(4 , 30 , 3)
+
+
+
+Current time: 31
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+(4 , 30 , 2)
+
+
+
+Current time: 32
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+(4 , 30 , 1)
+
+
+
+Current time: 33
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 34
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 35
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 36
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 37
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 38
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 39
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 40
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 41
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 42
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 43
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 44
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 45
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 46
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 47
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 48
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 49
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 50
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 51
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 52
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 53
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 54
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 55
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 56
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 57
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 58
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+
+Current time: 59
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
+
+

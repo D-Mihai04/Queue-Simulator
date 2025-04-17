@@ -7,6 +7,7 @@ import java.util.concurrent.atomic.AtomicInteger;
 public class Queue implements Runnable {
     private BlockingQueue<Client> clients;
     private AtomicInteger waitingPeriod;
+    public volatile boolean running = true;
 
 
 
@@ -54,7 +55,7 @@ public class Queue implements Runnable {
 
     @Override
     public void run() {
-        while (true) {
+        while (running) {
             try {
                 Thread.sleep(1000);
             } catch (InterruptedException e) {
@@ -63,5 +64,9 @@ public class Queue implements Runnable {
             }
             processClients();
         }
+    }
+
+    public void stopQueue() {
+        running = false;
     }
 }

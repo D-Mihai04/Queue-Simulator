@@ -1,46 +1,107 @@
-Client with id: 1 has arrival time: 1 and service time: 2
+Client with id: 1 has arrival time: 1 and service time: 1
 Client with id: 2 has arrival time: 1 and service time: 2
-Client with id: 3 has arrival time: 1 and service time: 2
-Client with id: 4 has arrival time: 1 and service time: 2
+Client with id: 5 has arrival time: 1 and service time: 1
+Client with id: 3 has arrival time: 2 and service time: 1
+Client with id: 4 has arrival time: 2 and service time: 1
+Client with id: 6 has arrival time: 2 and service time: 2
+Client with id: 7 has arrival time: 2 and service time: 1
+Client with id: 8 has arrival time: 2 and service time: 2
 
 Current time: 0
+Waiting clients:
+(1 , 1 , 1); (2 , 1 , 2); (5 , 1 , 1); (3 , 2 , 1); (4 , 2 , 1); (6 , 2 , 2); (7 , 2 , 1); (8 , 2 , 2); 
 Queue 1:
 Empty
 
+Queue 2:
+Empty
+
+
 
 Current time: 1
+Waiting clients:
+(3 , 2 , 1); (4 , 2 , 1); (6 , 2 , 2); (7 , 2 , 1); (8 , 2 , 2); 
 Queue 1:
-Client id: 1 - Arrival Time: 1 Service Time: 2
-Client id: 2 - Arrival Time: 1 Service Time: 2
-Client id: 3 - Arrival Time: 1 Service Time: 2
-Client id: 4 - Arrival Time: 1 Service Time: 2
+(1 , 1 , 1)
+(5 , 1 , 1)
+
+Queue 2:
+(2 , 1 , 2)
+
 
 
 Current time: 2
+Waiting clients:
+
 Queue 1:
-Client id: 1 - Arrival Time: 1 Service Time: 1
-Client id: 2 - Arrival Time: 1 Service Time: 2
-Client id: 3 - Arrival Time: 1 Service Time: 2
-Client id: 4 - Arrival Time: 1 Service Time: 2
+(5 , 1 , 1)
+(3 , 2 , 1)
+(6 , 2 , 2)
+
+Queue 2:
+(2 , 1 , 1)
+(4 , 2 , 1)
+(7 , 2 , 1)
+(8 , 2 , 2)
+
 
 
 Current time: 3
+Waiting clients:
+
 Queue 1:
-Client id: 2 - Arrival Time: 1 Service Time: 2
-Client id: 3 - Arrival Time: 1 Service Time: 2
-Client id: 4 - Arrival Time: 1 Service Time: 2
+(3 , 2 , 1)
+(6 , 2 , 2)
+
+Queue 2:
+(4 , 2 , 1)
+(7 , 2 , 1)
+(8 , 2 , 2)
+
 
 
 Current time: 4
+Waiting clients:
+
 Queue 1:
-Client id: 2 - Arrival Time: 1 Service Time: 1
-Client id: 3 - Arrival Time: 1 Service Time: 2
-Client id: 4 - Arrival Time: 1 Service Time: 2
+(6 , 2 , 2)
+
+Queue 2:
+(7 , 2 , 1)
+(8 , 2 , 2)
+
 
 
 Current time: 5
+Waiting clients:
+
 Queue 1:
-Client id: 3 - Arrival Time: 1 Service Time: 2
-Client id: 4 - Arrival Time: 1 Service Time: 2
+(6 , 2 , 1)
+
+Queue 2:
+(8 , 2 , 2)
+
+
+
+Current time: 6
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+(8 , 2 , 1)
+
+
+
+Current time: 7
+Waiting clients:
+
+Queue 1:
+Empty
+
+Queue 2:
+Empty
+
 
 
