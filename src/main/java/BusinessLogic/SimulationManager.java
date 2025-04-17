@@ -62,7 +62,7 @@ public class SimulationManager implements Runnable {
 
     public synchronized void writeClientsToFile() {
         try {
-            writer = new BufferedWriter(new FileWriter("test3.txt"));
+            writer = new BufferedWriter(new FileWriter("queues.txt"));
             for (Client client : clients) {
                 writer.write("Client with id: " + client.getId() + " has arrival time: " + client.getArrivalTime()
                         + " and service time: " + client.getServiceTime());
